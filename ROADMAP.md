@@ -4,14 +4,14 @@
 
 ### Core
 
-- [ ] Data types
-- [ ] Operators, conditions and loops
-- [ ] Strings
-- [ ] Lists and tuples
-- [ ] Sets and dicts
-- [ ] Comprehensions
-- [ ] Functions, `*args` and `**kwargs`
-- [ ] Lambdas and scope
+- [x] Data types
+- [x] Operators, conditions and loops
+- [x] Strings
+- [x] Lists and tuples
+- [x] Sets and dicts
+- [x] Comprehensions
+- [x] Functions, `*args` and `**kwargs`
+- [x] Lambdas and scope
 
 ### OOP
 
