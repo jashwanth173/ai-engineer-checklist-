@@ -44,19 +44,19 @@
 
 ### uv
 
-- [ ] Virtual environments
-- [ ] Dependencies
-- [ ] pyproject.toml
-- [ ] Lock files
+- [x] Virtual environments
+- [x] Dependencies
+- [x] pyproject.toml
+- [x] Lock files
 
 ### Async
 
-- [ ] Event loop
-- [ ] Coroutines and tasks
-- [ ] asyncio.gather
-- [ ] Timeouts and cancellation
-- [ ] Retries
-- [ ] Concurrency limits
+- [x] Event loop
+- [x] Coroutines and tasks
+- [x] asyncio.gather
+- [x] Timeouts and cancellation
+- [x] Retries
+- [x] Concurrency limits
 
 ### Pydantic
 
