@@ -802,7 +802,7 @@
 - [ ] Sunday: 2 timed
 
 **Phase check:** pick 4 random problems from this phase and solve at least 3 in 90 minutes.
-
+By the end of the 6 months, you'll have completed 260 new questions
 ## Skipped on purpose
 
 Segment trees, Fenwick trees, suffix arrays, KMP, network flow and bitmask DP. Add them only if a company you target asks for them.
