@@ -17,8 +17,8 @@
 
 **Mon 4 Jan**
 
-- [ ] 1. [Two Sum](https://leetcode.com/problems/two-sum/) (Easy)
-- [ ] 26. [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) (Easy)
+- [x] 1. [Two Sum](https://leetcode.com/problems/two-sum/) (Easy)
+- [x] 26. [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) (Easy)
 
 **Tue 5 Jan**
 
