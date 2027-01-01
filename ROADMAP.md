@@ -60,16 +60,16 @@
 
 ### Pydantic
 
-- [ ] Models
-- [ ] Field and custom validators
-- [ ] Nested models
-- [ ] Serialisation
-- [ ] Settings
+- [x] Models
+- [x] Field and custom validators
+- [x] Nested models
+- [x] Serialisation
+- [x] Settings
 
 ### Additional
 
-- [ ] Git and GitHub (start on day one)
-- [ ] Data structures and algorithms
+- [x] Git and GitHub (start on day one)
+- [x] Data structures and algorithms
 
 ### Project
 
