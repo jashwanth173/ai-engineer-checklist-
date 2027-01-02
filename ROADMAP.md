@@ -79,12 +79,12 @@
 
 ### HTTPS and REST
 
-- [ ] Request and response cycle
-- [ ] TLS basics
-- [ ] Methods, status codes and headers
-- [ ] Pagination
-- [ ] API keys and JWT
-- [ ] CORS
+- [x] Request and response cycle
+- [x] TLS basics
+- [x] Methods, status codes and headers
+- [x] Pagination
+- [x] API keys and JWT
+- [x] CORS
 
 ### FastAPI
 
