@@ -22,8 +22,8 @@
 
 **Tue 5 Jan**
 
-- [ ] 27. [Remove Element](https://leetcode.com/problems/remove-element/) (Easy)
-- [ ] 121. [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (Easy)
+- [x] 27. [Remove Element](https://leetcode.com/problems/remove-element/) (Easy)
+- [x] 121. [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) (Easy)
 
 **Wed 6 Jan**
 
